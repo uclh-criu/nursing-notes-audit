@@ -1,0 +1,7 @@
+pandas
+python-dotenv
+openai
+transformers
+openpyxl
+jupyter
+ipykernel
